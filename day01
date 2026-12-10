@@ -1,0 +1,16 @@
+# Day01｜C++ 学习打卡
+日期：2026-12-11
+
+✅ 今日任务
+1. 熟悉 VSCode 和 MinGW-w64 
+2. 编写并运行 Hello World 程序
+
+💻 示例代码
+```cpp
+#include <iostream>
+using namespace std;
+int main()
+{
+    cout << "坚持学习 C++！" << endl;
+    return 0;
+}
